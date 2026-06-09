@@ -1,0 +1,3 @@
+Highest Marks: 90
+Lowest Marks: 45
+Average Marks: 70
